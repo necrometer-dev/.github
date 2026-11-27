@@ -1,7 +1,7 @@
 # ☩ THE NECROMETER ☩
 
 <p align="center">
-  <em>An instrument for measuring how dead your GitHub repositories are.</em>
+  <em>Proof of life against AI rot — measuring whether a GitHub account or repository is actively maintained.</em>
 </p>
 
 <p align="center">
@@ -21,14 +21,15 @@
 
 ### The Necrosis Spectrum
 
-Every GitHub account accumulates corpses: abandoned side-projects, forgotten forks, and code left to freeze in the dark. The Necrometer examines your commit history, push recency, archived status, and stranded stars to weigh your soul on a scale from vital to fully necrotic:
+Every GitHub account accumulates corpses: abandoned side-projects, forgotten forks, and code left to freeze in the dark. The Necrometer weighs push recency, archived status, stillborn repos, and stranded stars from vital to fully necrotic (accounts with `0` non-fork repos read *Ghost — nothing to bury*, and `< 3` repos read *Insufficient Corpses*):
 
 | Index | Status | Diagnosis |
 |:---:|:---|:---|
-| **0% – 14%** | 🟢 **Hale & Active** | *The Maintainer* — recent commits, fresh life, corpses cleanly buried. |
-| **15% – 49%** | 🟡 **Cooling** | *Cemetery Groundskeeper* — signs of life remain, but winter approaches. |
-| **50% – 79%** | 🟠 **Cold & Morbid** | *Crypt Keeper* — the graveyard outnumbers the living; stars stranded. |
-| **80% – 100%** | 🔴 **Necrotic** | *Mausoleum* — no heartbeat detected; total digital decay. |
+| **0% – 14%** | 🟢 **Vital** | *The Maintainer* (users) / *Healthy Churn* (orgs) — active pushes, corpses cleanly buried. |
+| **15% – 34%** | 🟡 **Healthy Churn** | Active baseline with a few older projects cooling off. |
+| **35% – 59%** | 🟠 **Serial Starter** | Starts things often; long-term follow-through is mixed. |
+| **60% – 79%** | 🔴 **Graveyard Keeper** | Abandoned repos outnumber active ones; stars stranded. |
+| **80% – 100%** | 💀 **Repo Necromancer** | No pulse detected; nearly every repo is cold or dead. |
 
 ---
 
@@ -37,15 +38,15 @@ Every GitHub account accumulates corpses: abandoned side-projects, forgotten for
 | Repository | Purpose |
 |:---|:---|
 | [**`necrometer`**](https://github.com/necrometer-dev/necrometer) | **The Core Engine.** High-performance Rust CLI, SVG gauge card renderer with embedded Creepster typography, and WebAssembly compilation target. |
-| [**`necrometer.dev`**](https://github.com/necrometer-dev/necrometer-dev.github.io) | **The Web Instrument.** Static haunted CRT web application hosted on GitHub Pages. Zero servers, client-side WASM necromancy, 1-click 𝕏 sharing, and high-res card exporter. |
+| [**`necrometer.dev`**](https://github.com/necrometer-dev/necrometer-dev.github.io) | **The Web Instrument.** Static CRT audit site on GitHub Pages with Proof-of-Life verdicts, `owner/repo` bot-filtered human commit checks, a tamper-proof live website badge, 1-click 𝕏 sharing, and PNG/SVG export. |
 | [**`necrometer-action`**](https://github.com/necrometer-dev/necrometer-action) | **The GitHub Action.** Automated composite action that summons the pinned release binary, verifies SHA-256 checksums, and carves an updated SVG into your repo daily. |
 
 ---
 
-### The Ritual — Bind the Necrometer to Your Profile or Repo
+### The Ritual — Bind the Necrometer to Your Profile
 
 #### 1. Inscribe the Daily Action
-Create `.github/workflows/necrometer.yml` in your profile repository (e.g. `<username>/<username>`) or project repo:
+Create `.github/workflows/necrometer.yml` in a profile repository (`<username>/<username>` or `<org>/.github`) rather than individual product repos so daily badge updates do not bump product `pushed_at` timestamps:
 
 ```yaml
 name: necrometer
