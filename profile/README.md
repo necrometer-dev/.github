@@ -1,8 +1,15 @@
 # necrometer-dev
 
-**Self-hosted containers, via API.** — Private Beta.
+**Knowledge & trading containers, powered by one API.** — Private Beta.
 
-`necrometer.dev` is an API trading platform for self-hosted open-source containers running on bare-metal homelab infrastructure — including **Hummingbot** (trading & bots), **OpenBB** (market data & analytics), **Twenty** (CRM), **AirTrail** (flight/travel tracking), and custom container workloads. Request scoped API keys with per-container permissions and rate limits.
+`necrometer.dev` is an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK execution containers for AI agents on bare-metal homelab infrastructure:
+
+- **SEC EDGAR + Docling** (`MIT`) — Public-domain 10-K, 10-Q, 8-K, Form 4, 13F, and XBRL filings parsed into JSON & Markdown
+- **Graphiti + Qdrant** (`Apache-2.0`) — Temporal knowledge graph and multi-tenant vector search
+- **OpenBB** (`Apache-2.0`) — Unified equity research, fundamentals, and market analytics
+- **QuestDB** (`Apache-2.0`) — High-speed time-series SQL engine for OHLCV & tick data
+- **LEAN & Qlib** (`Apache-2.0 · MIT`) — Backtesting, alpha factor research, and ML portfolio simulation
+- **Alpaca MCP & Hummingbot** (`MIT · Apache-2.0`) — BYOK stock, options, and exchange execution
 
 ## Active Repositories
 
