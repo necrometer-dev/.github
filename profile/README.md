@@ -1,8 +1,8 @@
 # necrometer-dev
 
-**Homelab compute, via API.** — Private Beta.
+**Self-hosted containers, via API.** — Private Beta.
 
-`necrometer.dev` is an API trading platform for self-hosted GPU and container workloads. Sign up for scoped API keys to access bare-metal inference, image generation, and custom container endpoints.
+`necrometer.dev` is an API trading platform for self-hosted open-source containers running on bare-metal homelab infrastructure — including **Hummingbot** (trading & bots), **OpenBB** (market data & analytics), **Twenty** (CRM), **AirTrail** (flight/travel tracking), and custom container workloads. Request scoped API keys with per-container permissions and rate limits.
 
 ## Active Repositories
 
