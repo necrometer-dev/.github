@@ -1,15 +1,15 @@
 # necrometer-dev
 
-**Knowledge & trading containers, powered by one API.** — Private Beta.
+**High-Availability Agent Knowledge APIs.** — Private Beta.
 
-`necrometer.dev` is an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK execution containers for AI agents on private cloud infrastructure:
+`necrometer.dev` runs stateless, permissively licensed (**Apache-2.0 / MIT**) financial and market intelligence containers active-active across multi-node private cloud infrastructure (zero database split-brain, automatic failover):
 
-- **SEC EDGAR + Docling** (`MIT`) — Public-domain 10-K, 10-Q, 8-K, Form 4, 13F, and XBRL filings parsed into JSON & Markdown
-- **Graphiti + Qdrant** (`Apache-2.0`) — Temporal knowledge graph and multi-tenant vector search
-- **OpenBB** (`Apache-2.0`) — Unified equity research, fundamentals, and market analytics
-- **QuestDB** (`Apache-2.0`) — High-speed time-series SQL engine for OHLCV & tick data
-- **LEAN & Qlib** (`Apache-2.0 · MIT`) — Backtesting, alpha factor research, and ML portfolio simulation
-- **Alpaca MCP & Hummingbot** (`MIT · Apache-2.0`) — BYOK stock, options, and exchange execution
+- **SEC EDGAR** (`MIT`) — Public-domain 10-K, 10-Q, 8-K, Form 4, 13F, and XBRL filings as JSON & Markdown
+- **OpenBB API** (`Apache-2.0`) — Stateless FastAPI equity fundamentals, macro, fixed-income, and BYOK market data
+- **US Macro & Rates** (`MIT`) — FRED series, US Treasury yield curves, BLS releases, and CFTC Commitments of Traders
+- **STOCK Act Disclosures** (`MIT`) — Structured JSON parsed from US House Clerk and Senate Periodic Transaction Reports
+- **Doc & Web Reader** (`MIT · Apache-2.0`) — CPU-only MarkItDown + Trafilatura extraction to clean LLM Markdown
+- **Quant Signals & GDELT** (`MIT · Apache-2.0`) — Stateless TA/QuantStats indicators and public-domain GDELT news tone
 
 ## Active Repositories
 
