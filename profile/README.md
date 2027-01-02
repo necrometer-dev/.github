@@ -2,7 +2,7 @@
 
 **Knowledge & trading containers, powered by one API.** — Private Beta.
 
-`necrometer.dev` is an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK execution containers for AI agents on bare-metal homelab infrastructure:
+`necrometer.dev` is an API trading platform running permissively licensed (**Apache-2.0 / MIT**) financial knowledge, quant research, and BYOK execution containers for AI agents on private cloud infrastructure:
 
 - **SEC EDGAR + Docling** (`MIT`) — Public-domain 10-K, 10-Q, 8-K, Form 4, 13F, and XBRL filings parsed into JSON & Markdown
 - **Graphiti + Qdrant** (`Apache-2.0`) — Temporal knowledge graph and multi-tenant vector search
